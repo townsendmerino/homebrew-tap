@@ -4,21 +4,21 @@ cask "zz" do
 
   on_macos do
     on_arm do
-      sha256 "88bfb36c2a4a3f796f8ae5317579a51b2d06ac9c89b0f557c1615105be231784"
+      sha256 "8db35424f8596af5a4c6987bf054e828af8e8d8aac4d0220c8da5e81a9507567"
       url "https://github.com/townsendmerino/zz/releases/download/v#{version}/zz_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3d652be6544c2bf0f97599336c577a5fc0e35e8b1da0bd15a91a062b9f04e877"
+      sha256 "0cd67e087481f9b87518ded6431bdf5f1785c9f598e205515ec912f7652dc2f8"
       url "https://github.com/townsendmerino/zz/releases/download/v#{version}/zz_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "187bbf6b20e201d4dd1e3ff6323b397ade4682663b12c463810445f1da494b30"
+      sha256 "3198fe24fa996dee1ce93faf1134e57187bf5f03c8182e2b4c94cccf3cc59238"
       url "https://github.com/townsendmerino/zz/releases/download/v#{version}/zz_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "66b3dae8e89b65f7ae3d91c385bd4caeacb234eb5c541aa5893204750959f4fc"
+      sha256 "4e5283e1f0397de251bc7d6837a6543ddde36c5b20c4ba39bc72d54e385ce35c"
       url "https://github.com/townsendmerino/zz/releases/download/v#{version}/zz_#{version}_linux_amd64.tar.gz"
     end
   end
